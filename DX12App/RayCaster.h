@@ -72,7 +72,8 @@ public:
 	RayHitInfo Cast(const Ray& ray,
 					float maxDist = FLT_MAX,
 					Node* exclude = nullptr) const;
-	
+
+
 private:
 
 	// 检测与对象节点是否碰撞,模型
